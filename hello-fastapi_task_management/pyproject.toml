@@ -1,0 +1,20 @@
+[project]
+name = "hello-fastapi"
+version = "0.1.0"
+description = "Task Management API with FastAPI, SQLModel, and NEON PostgreSQL"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.128.0",
+    "uvicorn>=0.40.0",
+    "sqlmodel>=0.0.22",
+    "psycopg2-binary>=2.9.9",
+    "python-dotenv>=1.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.0.2",
+    "pytest-cov>=7.0.0",
+]
